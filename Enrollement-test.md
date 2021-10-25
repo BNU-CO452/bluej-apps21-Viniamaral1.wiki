@@ -1,0 +1,13 @@
+Student ID: 22029282 Name: Vinicius
+ Student ID: 22029282 Name: Vinicius
+ --------------------------------
+   App211: Course Details
+ --------------------------------
+
+ Course Code: BB1ARI1: Artificial Intelligence
+
+ --------------------------------
+   App211: Course Details
+ --------------------------------
+
+ Course Code: BB1ARI1: Artificial Intelligence
