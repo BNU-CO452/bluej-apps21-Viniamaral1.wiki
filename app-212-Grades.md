@@ -90,8 +90,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em></em>
 
-[Link to the Terminal Window Tests Stage 1]()     
-[app212-grades/tests/grade test 2 completed.JPG]()
+[https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test1.txt]()     
+[https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/test2completed.txt]()
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
