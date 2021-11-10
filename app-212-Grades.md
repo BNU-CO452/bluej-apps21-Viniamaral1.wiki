@@ -45,7 +45,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 *To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test1.JPG
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test1.JPG)
 
 ## Testing Stage 1
 
@@ -86,7 +86,7 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test%202%20completed.JPG)</em>
+<em>(https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test%202%20completed.JPG)</em>
 
 [Link to the Terminal Window Tests Stage 1]()     
 [app212-grades/tests/grade test 2 completed.JPG]()
