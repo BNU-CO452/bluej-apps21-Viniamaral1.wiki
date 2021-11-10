@@ -45,7 +45,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 *To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test1.JPG)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test1.JPG) (https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test%202%20completed.JPG)
 
 ## Testing Stage 1
 
@@ -76,7 +76,6 @@ Code needs to be added to:-
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
 
-![Class Diagram] (https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test%202%20completed.JPG)
 
 ## Data Validation Testing
 
