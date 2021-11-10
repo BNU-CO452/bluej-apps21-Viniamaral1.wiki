@@ -76,6 +76,8 @@ Code needs to be added to:-
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
 
+(https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app212-grades/tests/grade%20test%202%20completed.JPG)
+
 ## Data Validation Testing
 
 1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
