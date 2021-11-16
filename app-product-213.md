@@ -69,9 +69,9 @@ Test stage 2 of your app by:-
 
 [test2 part1 completed](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app213-products/tests/test%202%20completed.JPG) 
 
-[A Link to the Terminal Window Printout of Tests Stage 3]() 
+[test 2 part 2 completed ](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app213-products/tests/test%202%20completed%20second.JPG) 
 
-[A Link to the Terminal Window Printout of Tests Stage 3]() 
+[test 2 part 3 completed](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app213-products/tests/test%202%20completed%20third%20part.JPG) 
 
 [teste one completed](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app213-products/tests/test1%20completed.txt)     
 [test two completed](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app213-products/tests/test2completed.txt)     
