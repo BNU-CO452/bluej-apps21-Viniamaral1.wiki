@@ -67,7 +67,7 @@ Test stage 2 of your app by:-
 
 <em>To be added by the student</em>
 
-[app213-products/tests/test1 completed.txt] (app213-products/tests/test1 completed.txt)     
+(app213-products/tests/test1 completed.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 2]()     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
