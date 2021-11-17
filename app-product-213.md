@@ -83,6 +83,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 1. It has a limited quantity of products to be added to the list (1000)
 2. Would be easier and fast if once the product is out of stock is removed automatically
-3. Feature/Improvement/Limitation
+3. the restock system just worked for a certain product
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
