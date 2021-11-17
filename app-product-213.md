@@ -81,7 +81,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
+1. It has a limited quantity of products to be added to the list (1000).
 2. Feature/Improvement/Limitation
 3. Feature/Improvement/Limitation
 4. Feature/Improvement/Limitation
