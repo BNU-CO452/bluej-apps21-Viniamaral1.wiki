@@ -85,4 +85,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. Would be easier and fast if once the product is out of stock is removed automatically
 3. the restock system just worked for a certain product
 4. when call the printing method the information is never shown on BLUEJ text file
-5. Feature/Improvement/Limitation
+5. create a several list with different items and list in a faster and efficient way
