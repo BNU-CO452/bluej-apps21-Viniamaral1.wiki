@@ -86,11 +86,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | "add", new ID and name | Product added | it worked | the product has been added with a new name and ID|
 | 04 | Add Product | "add", existing ID | Error Message | it worked |message that ID in use |
 | 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | it worked |the system informs that there`s no item |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | it worked |the amount bought has been added to the product |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |it somehow worked  |the system asks for the product and informs if its running out of stock |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
