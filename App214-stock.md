@@ -106,4 +106,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 2. It could give the option of notify the customer when the product is back on stock
 3. offer/ provide option to customize the product (size, weight, flavour etc)
 4. Even if the product is not available we could create a command to offer something similar 
-5. Feature/Improvement/Limitation
+5. Offer products as a combo for example if you buy a book from a series we could offer the option to buy the pervious books or if we are selling accessories for a phone (cases, screen protector) so the system could offer something to buy as combo (ex "maybe you are interested to buy this item")  
