@@ -90,7 +90,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | it worked |the amount bought has been added to the product |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |It worked  |the code added print and works the system shows the option |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | the code added print and works the system shows the option | the system asks for the input but it does not show me the result|
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |it somehow worked  |the system asks for the product and informs if its running out of stock |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |it somehow worked  |the system asks for the product and informs if its running out of stock, also it allows me to give a amount to re-stock |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |the system shows the option  | I was able to added and work half way through on Bluej|
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
