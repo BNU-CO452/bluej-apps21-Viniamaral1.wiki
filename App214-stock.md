@@ -64,6 +64,8 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-Viniamaral1/blob/master/app214-stock/Diagram%201%20completed.JPG)
 
 I had to use a different software to create my diagram 
+The Intlliej on Bucks Anywhere does not seems to have the Diagram option.
+
 
 ### UML: Class Diagram (10 marks)
 
