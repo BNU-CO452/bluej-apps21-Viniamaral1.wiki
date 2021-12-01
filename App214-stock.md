@@ -105,5 +105,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 1. It could give the option of Pre-order
 2. It could give the option of notify the customer when the product is back on stock
 3. offer/ provide option to customize the product (size, weight, flavour etc)
-4. Feature/Improvement/Limitation
+4. Even if the product is not available we could create a command to offer something similar 
 5. Feature/Improvement/Limitation
