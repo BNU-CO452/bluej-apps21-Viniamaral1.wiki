@@ -83,7 +83,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed | 10 products |all products has been printed |
+| 01 | Print products | "print" | 10 Products printed | 10 products printed |all products has been printed |
 | 02 | Quit App | "quit" | Application ends | it works |the system quits the program |
 | 03 | Add Product | "add", new ID and name | Product added | it worked | the product has been added with a new name and ID|
 | 04 | Add Product | "add", existing ID | Error Message | it worked |message that ID in use |
